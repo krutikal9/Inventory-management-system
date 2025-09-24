@@ -1,0 +1,32 @@
+# Ignore MacOS system files
+.DS_Store
+
+# Node modules (if you use Node.js for backend or frontend)
+node_modules/
+
+# Ignore uploaded files that don't need to be in version control
+/uploads/*
+
+# Ignore environment files containing sensitive information (like .env files)
+.env
+
+# Ignore log files
+*.log
+
+# Ignore package-lock.json (if you want to ignore it, typically in frontend apps or Node.js projects)
+package-lock.json
+
+# Ignore IDE-specific files (for example, JetBrains, VS Code, etc.)
+.idea/
+.vscode/
+
+# Ignore npm-debug files
+npm-debug.log
+
+# Ignore the build output directory (if relevant)
+dist/
+build/
+
+# Ignore any other unnecessary files
+*.bak
+*.tmp
